@@ -1,51 +1,72 @@
 <div align="center">
 
-# Software Developer | Automation, Integrations & Runtime Systems
+# Hi, I'm Whis 👋
 
-**Python · C#/.NET · C++ · WebSockets · REST APIs · SQL**
+### Software Developer · Automation, Integrations & Runtime Systems
 
-I build reliable automation, integration, desktop, mobile and runtime tools—from unclear requirements and architecture to testing, deployment and production support.
+I build automation, integration, desktop and mobile software end to end:<br>
+from unclear requirements and architecture to testing, release and production support.
 
-[App Store product](https://apps.apple.com/us/app/messagepilot-sms-forwarder/id6762195478) · [LinkedIn](https://www.linkedin.com/in/mehmetorcunozer/)
+[![MessagePilot on the App Store](https://img.shields.io/badge/App%20Store-MessagePilot-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/messagepilot-sms-forwarder/id6762195478)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehmetorcunozer/)
 
 </div>
 
-## Proof of shipped work
+## 🧰 Tech stack
 
-**[MessagePilot — SMS Forwarder](https://apps.apple.com/us/app/messagepilot-sms-forwarder/id6762195478)** · Flutter/Dart · iOS · [sanitized architecture showcase](https://github.com/orcun9988/message-router-mobile-showcase)
+**Languages**&nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-MessagePilot automatically forwards SMS messages received on an iPhone to destinations such as Telegram or email according to user-defined rules. It is a production App Store product developed and maintained end to end. Public materials are intentionally limited to safe architecture examples and store screenshots.
+**Frameworks**&nbsp;
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
+![Qt](https://img.shields.io/badge/PyQt-41CD52?style=flat-square&logo=qt&logoColor=white)
 
-## Selected engineering work
+**Also**&nbsp;
+`WebSockets / WAMP` `REST APIs` `Win32` `DirectX` `Git` `IDA` `Ghidra` `dnSpy` `Wireshark`
 
-| Project | Technology | What it demonstrates |
+## 🚀 Shipped product
+
+### [MessagePilot — SMS Forwarder](https://apps.apple.com/us/app/messagepilot-sms-forwarder/id6762195478)
+
+Forwards SMS messages received on an iPhone to Telegram or email according to user-defined rules.
+A production App Store product that I develop and maintain end to end: Flutter app, native iOS intent and PHP backend.
+
+`Flutter` `Dart` `iOS` `REST` · [architecture showcase →](https://github.com/orcun9988/message-router-mobile-showcase)
+
+## 📂 Selected projects
+
+| Project | Stack | What it shows |
 |---|---|---|
-| Private Commercial Real-Time Automation Platform | Python · WebSocket/WAMP · REST · PyQt · SQLite | Multi-source event processing, rule matching, deduplication, session recovery, monitoring, licensing, signed updates and regression testing. Production source and integrations remain confidential. |
-| [SiteOps — Lara Site Management](https://github.com/orcun9988/Site-Yonetim-Sistemi) | C# · .NET 8 · WinForms · MySQL | Independently built site-management automation, resident and debt workflows, 30/70 metered central-billing allocation, Excel reporting and a privacy-safe UI refresh |
-| [MessagePilot — SMS Forwarder](https://github.com/orcun9988/message-router-mobile-showcase) | Flutter · Dart · iOS · REST | A shipped App Store product that routes incoming iPhone SMS messages to Telegram or email according to user-defined rules |
-| [Cross-Platform Fitness Companion](https://github.com/orcun9988/cross-platform-fitness-companion-showcase) | C# · .NET MAUI · XAML | A real multi-platform application with nutrition, workout, sleep, hydration, local persistence, notifications and service boundaries |
-| [Signal Chain Unity Puzzle](https://github.com/orcun9988/signal-chain-unity-puzzle) | C# · Unity 6 | Complete 2D puzzle, data-driven levels, graph traversal, automated verification and a reproducible Windows build |
-| [Unity Runtime Analysis Showcase](https://github.com/orcun9988/unity-runtime-analysis-showcase) | C# · Unity · Harmony | Mono/IL2CPP discovery, safe instrumentation, lifecycle handling and diagnostic UI |
-| [Secure Delivery Launcher Showcase](https://github.com/orcun9988/secure-delivery-launcher-showcase) | C++ · Win32 · DirectX | Authenticated artifact delivery, validation states and desktop UI architecture |
-| [USDT/TRY Arbitrage Monitor](https://github.com/orcun9988/arbitrage-checker-discord-bot) | Python · REST APIs | Market-data monitoring, notification adapters and environment-based secret handling |
+| [**WakeBeam**](https://github.com/orcun9988/WakeBeam) | Swift · SwiftUI | Wake-on-LAN for iPhone: magic packet core with unit tests and an app skeleton |
+| [**SiteOps — Site Management**](https://github.com/orcun9988/Site-Yonetim-Sistemi) | C# · .NET 8 · MySQL | Resident and debt workflows, metered central-billing allocation, Excel reporting |
+| [**Cross-Platform Fitness Companion**](https://github.com/orcun9988/cross-platform-fitness-companion-showcase) | C# · .NET MAUI | Nutrition, workout, sleep and hydration tracking with local persistence and notifications |
+| [**Signal Chain**](https://github.com/orcun9988/signal-chain-unity-puzzle) | C# · Unity 6 | Complete 2D puzzle with data-driven levels, automated verification and a reproducible build |
+| [**Unity Runtime Analysis**](https://github.com/orcun9988/unity-runtime-analysis-showcase) | C# · Unity · Harmony | Mono/IL2CPP discovery, safe instrumentation and diagnostic UI |
+| [**Secure Delivery Launcher**](https://github.com/orcun9988/secure-delivery-launcher-showcase) | C++ · Win32 · DirectX | Authenticated artifact delivery, validation states and desktop UI architecture |
+| [**USDT/TRY Arbitrage Monitor**](https://github.com/orcun9988/arbitrage-checker-discord-bot) | Python · REST | Market-data monitoring with notification adapters |
+| *Private real-time automation platform* | Python · WebSocket/WAMP · PyQt · SQLite | Multi-source event processing, rule matching, session recovery, licensing and signed updates |
 
-## Core engineering work
+## 🛠 What I work on
 
-- Real-time automation and integration systems using Python, WebSocket/WAMP, REST APIs, rule processing, persistent storage, notifications, monitoring and fault recovery
-- Windows desktop applications and internal tools using C#, C++, .NET, WPF, WinForms, Win32, DirectX and PyQt
-- Backend and web systems involving PHP, Python, SQL, authentication, API integrations, hosting, SSL, deployment, logging and production support
-- Cross-platform mobile applications using Flutter/Dart or .NET MAUI, local persistence, permissions, notifications and background workflows
-- Unity C# gameplay scripting, mechanics, runtime UI, Mono/IL2CPP analysis, lifecycle tracing, diagnostic tools and compatibility-focused extensions
-- Defensive debugging and authorized security validation using traffic inspection, reverse engineering, failure-path analysis and reproducible tests
+- **Automation & integrations** — real-time systems with WebSocket/WAMP and REST APIs, rule processing, monitoring and fault recovery
+- **Mobile** — Flutter/Dart, SwiftUI and .NET MAUI apps with local persistence, notifications and background workflows
+- **Desktop & tooling** — Windows applications and internal tools in C#, C++, WPF, WinForms, Win32 and PyQt
+- **Backend & web** — PHP, Python and SQL services: authentication, API integrations, hosting, deployment and production support
+- **Unity & runtime systems** — gameplay scripting, runtime UI, Mono/IL2CPP analysis and diagnostic tools
 
-## Engineering approach
+## 🤝 Working with me
 
-I have delivered independent commercial software for more than six years. I take ownership from an unclear requirement to a verified working result, with an emphasis on observable components, explicit boundaries, defensive error handling, recovery paths and repeatable tests.
+More than six years of independent commercial software delivery. I take ownership from an unclear requirement to a verified working result, with explicit boundaries, defensive error handling and repeatable tests.
 
-I use AI coding assistants selectively to shorten research, boilerplate, testing, documentation and refactoring time; requirements, architecture, review, security decisions and final verification remain my responsibility.
+Open to individual-contributor roles in automation, backend/API integrations, mobile products, Windows tooling, Unity C# or security-minded engineering. Remote, hybrid and relocation opportunities in Türkiye are welcome.
 
-Public repositories are sanitized portfolio editions. Production credentials, customer data, private services, paid-source modules and commercially sensitive integrations are intentionally excluded.
-
-
-
-`Python` `C#` `C++` `.NET` `WebSockets` `REST APIs` `SQL` `PyQt` `Win32` `Flutter` `Unity` `Git` `IDA` `dnSpy` `Ghidra` `Wireshark`
+<sub>Public repositories are sanitized portfolio editions: production credentials, customer data and commercially sensitive integrations are intentionally excluded.</sub>

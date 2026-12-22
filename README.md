@@ -46,10 +46,6 @@ I use AI coding assistants selectively to shorten research, boilerplate, testing
 
 Public repositories are sanitized portfolio editions. Production credentials, customer data, private services, paid-source modules and commercially sensitive integrations are intentionally excluded.
 
-## Current focus
 
-Open to individual-contributor roles involving automation, backend/API integrations, mobile products, Windows tooling, QA automation, runtime systems, Unity C# gameplay/tools, technical QA or security-minded engineering. Remote, hybrid and relocation opportunities in Türkiye are welcome.
-
-I am happy to demonstrate my skills through a take-home case, coding exercise or confidential technical walkthrough.
 
 `Python` `C#` `C++` `.NET` `WebSockets` `REST APIs` `SQL` `PyQt` `Win32` `Flutter` `Unity` `Git` `IDA` `dnSpy` `Ghidra` `Wireshark`
